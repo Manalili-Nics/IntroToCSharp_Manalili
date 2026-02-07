@@ -12,3 +12,4 @@ C:\Users\NICOLE_MANALILI\IntroToCSharp_Manalili\obj\Debug\net10.0\refint\IntroTo
 C:\Users\NICOLE_MANALILI\IntroToCSharp_Manalili\obj\Debug\net10.0\IntroToCSharp_Manalili.pdb
 C:\Users\NICOLE_MANALILI\IntroToCSharp_Manalili\obj\Debug\net10.0\IntroToCSharp_Manalili.genruntimeconfig.cache
 C:\Users\NICOLE_MANALILI\IntroToCSharp_Manalili\obj\Debug\net10.0\ref\IntroToCSharp_Manalili.dll
+C:\Users\NICOLE_MANALILI\IntroToCSharp_Manalili\obj\Debug\net10.0\IntroToCSharp_Manalili.sourcelink.json
