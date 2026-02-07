@@ -1,0 +1,14 @@
+C:\Users\NICOLE_MANALILI\IntroToCSharp_Manalili\bin\Debug\net10.0\IntroToCSharp_Manalili.exe
+C:\Users\NICOLE_MANALILI\IntroToCSharp_Manalili\bin\Debug\net10.0\IntroToCSharp_Manalili.deps.json
+C:\Users\NICOLE_MANALILI\IntroToCSharp_Manalili\bin\Debug\net10.0\IntroToCSharp_Manalili.runtimeconfig.json
+C:\Users\NICOLE_MANALILI\IntroToCSharp_Manalili\bin\Debug\net10.0\IntroToCSharp_Manalili.dll
+C:\Users\NICOLE_MANALILI\IntroToCSharp_Manalili\bin\Debug\net10.0\IntroToCSharp_Manalili.pdb
+C:\Users\NICOLE_MANALILI\IntroToCSharp_Manalili\obj\Debug\net10.0\IntroToCSharp_Manalili.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NICOLE_MANALILI\IntroToCSharp_Manalili\obj\Debug\net10.0\IntroToCSharp_Manalili.AssemblyInfoInputs.cache
+C:\Users\NICOLE_MANALILI\IntroToCSharp_Manalili\obj\Debug\net10.0\IntroToCSharp_Manalili.AssemblyInfo.cs
+C:\Users\NICOLE_MANALILI\IntroToCSharp_Manalili\obj\Debug\net10.0\IntroToCSharp_Manalili.csproj.CoreCompileInputs.cache
+C:\Users\NICOLE_MANALILI\IntroToCSharp_Manalili\obj\Debug\net10.0\IntroToCSharp_Manalili.dll
+C:\Users\NICOLE_MANALILI\IntroToCSharp_Manalili\obj\Debug\net10.0\refint\IntroToCSharp_Manalili.dll
+C:\Users\NICOLE_MANALILI\IntroToCSharp_Manalili\obj\Debug\net10.0\IntroToCSharp_Manalili.pdb
+C:\Users\NICOLE_MANALILI\IntroToCSharp_Manalili\obj\Debug\net10.0\IntroToCSharp_Manalili.genruntimeconfig.cache
+C:\Users\NICOLE_MANALILI\IntroToCSharp_Manalili\obj\Debug\net10.0\ref\IntroToCSharp_Manalili.dll
