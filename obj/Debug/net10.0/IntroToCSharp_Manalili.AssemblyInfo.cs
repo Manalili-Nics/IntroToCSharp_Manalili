@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("IntroToCSharp_Manalili")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d01db9459512a5941b7aad9dd99f50a96c57f6a3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bae33b4a324951760e5d2af0c7ea0616fcb1fc2b")]
 [assembly: System.Reflection.AssemblyProductAttribute("IntroToCSharp_Manalili")]
 [assembly: System.Reflection.AssemblyTitleAttribute("IntroToCSharp_Manalili")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
